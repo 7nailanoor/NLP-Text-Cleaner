@@ -1,0 +1,18 @@
+
+========== TEXTCLEAN PRO REPORT ==========
+
+Word Count: 263
+
+Character Count: 1694
+
+Sentence Count: 19
+
+Vocabulary Size: 179
+
+Emails Found: 0
+
+Phone Numbers Found: 0
+
+URLs Found: 0
+
+=========================================
